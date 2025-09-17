@@ -4,15 +4,14 @@
 
 1. **在 GitHub 上创建仓库**
    - 访问 https://github.com/new
-   - 仓库名：`yishu-admin`
+   - 仓库名：`Yishu-admin`
    - 描述：`易术科技管理后台系统`
    - 选择 Public 或 Private
    - **不要**勾选任何初始化选项
 
 2. **连接远程仓库**
    ```bash
-   # 替换 YOUR_USERNAME 为您的 GitHub 用户名
-   git remote add origin https://github.com/YOUR_USERNAME/yishu-admin.git
+   git remote add origin https://github.com/edleo7/Yishu-admin.git
    ```
 
 3. **上传代码**
@@ -26,7 +25,7 @@
 
 2. **连接远程仓库**
    ```bash
-   git remote add origin https://github.com/YOUR_USERNAME/yishu-admin.git
+   git remote add origin https://github.com/edleo7/Yishu-admin.git
    ```
 
 3. **推送代码**
@@ -55,7 +54,7 @@
 
 3. **创建并推送仓库**
    ```bash
-   gh repo create yishu-admin --public --source=. --remote=origin --push
+   gh repo create Yishu-admin --public --source=. --remote=origin --push
    ```
 
 ## 上传后设置
@@ -80,7 +79,7 @@
 ### Q: 提示 "remote origin already exists"
 ```bash
 git remote remove origin
-git remote add origin https://github.com/YOUR_USERNAME/yishu-admin.git
+git remote add origin https://github.com/edleo7/Yishu-admin.git
 ```
 
 ### Q: 提示 "Permission denied"
@@ -89,7 +88,7 @@ git remote add origin https://github.com/YOUR_USERNAME/yishu-admin.git
 ssh -T git@github.com
 
 # 或使用 HTTPS
-git remote set-url origin https://github.com/YOUR_USERNAME/yishu-admin.git
+git remote set-url origin https://github.com/edleo7/Yishu-admin.git
 ```
 
 ### Q: 提示 "fatal: not a git repository"
@@ -103,7 +102,7 @@ git commit -m "Initial commit"
 
 访问您的 GitHub 仓库地址：
 ```
-https://github.com/YOUR_USERNAME/yishu-admin
+https://github.com/edleo7/Yishu-admin
 ```
 
 应该能看到所有项目文件。
